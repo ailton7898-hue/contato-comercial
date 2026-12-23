@@ -2,7 +2,7 @@
 
 Página de contato comercial de **Ailton Couto**: vendas B2B na prática, com comercial, atendimento e follow-up, a partir de Lucas do Rio Verde/MT.
 
-**No ar:** https://ailton7898-hue.github.io/contato/
+**No ar:** https://ailton7898-hue.github.io/contato-comercial/
 
 É a página ligada ao destaque do meu LinkedIn, para quem quer conversar sobre vendas B2B, processo comercial, atendimento e follow-up.
 
